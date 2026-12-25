@@ -28,6 +28,6 @@ export const analyzeResume = (resumeFile, jobDescription) => {
   return API.post("/ai/analyze", formData, {
     headers: { "Content-Type": "multipart/form-data" },
   });
-});
+};
 
 export default API;
