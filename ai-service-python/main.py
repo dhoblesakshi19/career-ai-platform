@@ -9,7 +9,8 @@ from dotenv import load_dotenv
 load_dotenv()
 
 app = FastAPI()
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+api_key = os.getenv("OPENAI_API_KEY")
+client = OpenAI(api_key=api_key) if api_key else None
 
 COMMON_SKILLS = [
     "java", "spring", "spring boot", "python", "fastapi", "react",
