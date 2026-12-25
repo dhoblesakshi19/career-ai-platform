@@ -1,5 +1,6 @@
 package com.careerai.backend.controller;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.io.ByteArrayResource;
 import org.springframework.http.*;
 import org.springframework.util.LinkedMultiValueMap;
@@ -13,7 +14,9 @@ import org.springframework.web.multipart.MultipartFile;
 public class AiController {
 
     private final RestTemplate restTemplate = new RestTemplate();
-    private final String PYTHON_AI_URL = "http://localhost:8000/analyze";
+
+    @Value("${ai.service.url}/analyze")
+    private String PYTHON_AI_URL;
 
     @PostMapping(value = "/analyze", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     public ResponseEntity<String> analyzeResume(
