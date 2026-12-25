@@ -1,0 +1,12 @@
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/BackendSpringApplication.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/config/SecurityConfig.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/controller/AiController.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/controller/AuthController.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/controller/JobApplicationController.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/model/ApplicationStatus.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/model/JobApplication.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/model/User.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/repository/JobApplicationRepository.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/repository/UserRepository.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/security/JwtAuthFilter.java
+/Users/saurabhdhoble/career-ai-platform/backend-spring/src/main/java/com/careerai/backend/security/JwtService.java
